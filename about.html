@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RC Rana Construction & Developer is a trusted name in Bargarh, Odisha for building and boundary construction. Located at Railway Station Road, Bargarh 768028 with 15+ years of excellence.">
+    <meta name="keywords" content="about RC Rana construction, construction company history, Bargarh construction services, RC Rana team, construction experience Odisha">
+    <title>About RC Rana Construction | 15+ Years of Excellence in Bargarh</title>
+    
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/logo.png" type="image/png">
+    
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --light-gold: #F4C430;
+            --dark-gray: #2C2C2C;
+            --light-gray: #f8f9fa;
+            --white: #FFFFFF;
+            --gradient: linear-gradient(135deg, #D4AF37 0%, #F4C430 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            overflow-x: hidden;
+            width: 100%;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        
+/* Top bar normal flow me, fixed nahi */
+.announcement-bar {
+    background: var(--gradient);
+    color: var(--white);
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+/* Header default me normal, fixed nahi */
+.navbar {
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: top 0.3s ease;
+}
+
+/* Sticky state */
+.navbar.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+}
+
+/* Content jump na kare isliye spacing */
+.sticky + .content {
+    margin-top: 80px;
+}
+        
+        .navbar.scrolled {
+            padding: 5px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        
+        .navbar-brand img {
+            height: 70px;
+            transition: height 0.3s ease;
+        }
+        
+        .navbar.scrolled .navbar-brand img {
+            height: 60px;
+        }
+        
+        .nav-link {
+            color: var(--dark-gray);
+            font-weight: 600;
+            margin: 0 15px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary-gold);
+        }
+        
+        .btn-call {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            border: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .btn-call:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+        
+        /* Page Header */
+        .page-header {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/about-banner.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+            margin-top: 0;
+            width: 100%;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            animation: fadeInDown 1s ease;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .breadcrumb {
+            background: transparent;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .breadcrumb-item {
+            color: var(--light-gold);
+            font-weight: 600;
+        }
+
+        .breadcrumb-item.active {
+            color: var(--white);
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            color: var(--white);
+        }
+
+        .breadcrumb-item a {
+            color: var(--light-gold);
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header {
+                height: 300px;
+            }
+            .page-header h1 {
+                font-size: 30px;
+            }
+        }
+        @media (max-width: 576px) {
+            .page-header h1 {
+                font-size: 18px;
+            }
+            .announcement-bar {
+                display: none;
+            }
+            .navbar-brand img {
+                height: 60px;
+            }
+            .section-title h2{
+                font-size: 18px !important;
+            }
+            .section-title p{
+                font-size: 14px !important;
+            }
+            p{
+                font-size: 14px !important;
+            }
+            .value-card h4{
+                font-size: 16px !important;
+            }
+            .choose-content h5{
+                font-size: 16px !important;
+            }
+            .choose-content p{
+                font-size: 14px !important;
+            }
+            .lead {
+                font-size: 14px !important;
+            }
+            .page-header{
+                height: 200px;
+            }
+            .section-title h2::after{
+                width: 60px;
+                left: 75px;
+            }
+            .footer h5 {
+                font-size: 16px !important;
+            }
+            .footer ul li a {
+                font-size: 13px !important;
+            }
+            .footer-bottom p {
+                font-size: 12px !important;
+            }
+            .footer{
+                text-align: center !important;
+            }
+            .footer-bottom{
+                margin-top: 0px !important;
+            }
+            .back-to-top{
+                right: 10px !important;
+            }
+            .whatsapp-float{
+                right: 10px !important;
+            }
+            .navbar-toggler {
+                border: 2px solid var(--primary-gold);
+            }
+        }
+
+        /* Loading Animation */
+        .loading-spinner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 5px solid var(--light-gray);
+            border-top: 5px solid var(--primary-gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Section */
+        .section {
+            padding: 20px 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            padding-right: 15px;
+            padding-left: 15px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        
+        .row {
+            margin-right: -15px;
+            margin-left: -15px;
+        }
+        
+        .section-title {
+            margin-bottom: 20px;
+        }
+        
+        .section-title h2 {
+            font-size: 30px;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient);
+            border-radius: 2px;
+        }
+        
+        /* Company Story Section */
+        .story-content {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.6s ease;
+        }
+        
+        .story-content.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .story-image {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.6s ease;
+        }
+        
+        .story-image.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .story-image img {
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            width: 100%;
+        }
+        
+        /* Mission & Vision Section */
+        .mission-vision-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .mission-vision-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 20s infinite ease-in-out;
+        }
+        
+        .mission-vision-section::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(244, 196, 48, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 25s infinite ease-in-out reverse;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            50% {
+                transform: translate(30px, 30px) scale(1.1);
+            }
+        }
+        
+        .mission-vision-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            opacity: 0;
+            transform: translateY(50px);
+        }
+        
+        .mission-vision-card.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .mission-card.animate {
+            animation: slideUpFade 0.8s ease 0.2s forwards;
+        }
+        
+        .vision-card.animate {
+            animation: slideUpFade 0.8s ease 0.4s forwards;
+        }
+        
+        @keyframes slideUpFade {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .mission-vision-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+        }
+        
+        .mv-image-wrapper {
+            position: relative;
+            overflow: hidden;
+            height: 280px;
+        }
+        
+        .mv-image {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .mv-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .mission-vision-card:hover .mv-image img {
+            transform: scale(1.15) rotate(2deg);
+        }
+        
+        .mv-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.9) 0%, rgba(244, 196, 48, 0.9) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .mission-vision-card:hover .mv-overlay {
+            opacity: 1;
+        }
+        
+        .mv-icon {
+            font-size: 5rem;
+            color: var(--white);
+            transform: scale(0) rotate(-180deg);
+            transition: transform 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        
+        .mission-vision-card:hover .mv-icon {
+            transform: scale(1) rotate(0deg);
+        }
+        
+        .mv-content {
+            padding: 35px;
+            position: relative;
+        }
+        
+        .mv-content h3 {
+            color: var(--dark-gray);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            font-weight: 800;
+        }
+        
+        .mv-content h3 i {
+            color: var(--primary-gold);
+            font-size: 1.5rem;
+        }
+        
+        .mv-divider {
+            width: 60px;
+            height: 4px;
+            background: var(--gradient);
+            margin-bottom: 20px;
+            border-radius: 2px;
+            transition: width 0.5s ease;
+        }
+        
+        .mission-vision-card:hover .mv-divider {
+            width: 100px;
+        }
+        
+        .mv-content p {
+            color: #555;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+        
+        .mv-features {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .mv-feature-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: var(--light-gray);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateX(-20px);
+        }
+        
+        .mission-vision-card.animate .mv-feature-item:nth-child(1) {
+            animation: slideInLeft 0.5s ease 0.6s forwards;
+        }
+        
+        .mission-vision-card.animate .mv-feature-item:nth-child(2) {
+            animation: slideInLeft 0.5s ease 0.8s forwards;
+        }
+        
+        .mission-vision-card.animate .mv-feature-item:nth-child(3) {
+            animation: slideInLeft 0.5s ease 1s forwards;
+        }
+        
+        @keyframes slideInLeft {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .mv-feature-item:hover {
+            background: var(--gradient);
+            color: var(--white);
+            transform: translateX(5px);
+        }
+        
+        .mv-feature-item i {
+            color: var(--primary-gold);
+            font-size: 1.1rem;
+            margin-right: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        .mv-feature-item:hover i {
+            color: var(--white);
+            transform: scale(1.2);
+        }
+        
+        .mv-feature-item span {
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        .vision-card .mv-overlay {
+            background: linear-gradient(135deg, rgba(44, 44, 44, 0.95) 0%, rgba(60, 60, 60, 0.95) 100%);
+        }
+        
+        @media (max-width: 991px) {
+            .mv-image-wrapper {
+                height: 240px;
+            }
+            
+            .mv-content h3 {
+                font-size: 1.5rem;
+            }
+            
+            .mv-icon {
+                font-size: 4rem;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .mission-vision-section::before,
+            .mission-vision-section::after {
+                display: none;
+            }
+            
+            .mv-image-wrapper {
+                height: 200px;
+            }
+            
+            .mv-content {
+                padding: 25px;
+            }
+            
+            .mv-content h3 {
+                font-size: 1.3rem;
+            }
+            
+            .mv-content p {
+                font-size: 14px;
+            }
+            
+            .mission-vision-card {
+                margin-bottom: 30px;
+            }
+            .area-badge.primary {
+                font-size: 17px !important;
+                padding: 15px !important;
+            }
+        }
+        
+        /* Values Section */
+        .values-section {
+            background: var(--light-gray);
+        }
+        
+        .value-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .value-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        
+        .value-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+        }
+        
+        .value-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.5rem;
+            color: var(--white);
+            transition: transform 0.4s ease;
+        }
+        
+        .value-card:hover .value-icon {
+            transform: rotateY(360deg);
+        }
+        
+        .value-card h4 {
+            margin-bottom: 15px;
+            color: var(--dark-gray);
+        }
+        
+        .value-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        /* Why Choose Us Section */
+        .choose-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .choose-item.animate {
+            animation: slideUp 0.6s ease forwards;
+        }
+        
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .choose-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 25px rgba(212, 175, 55, 0.2);
+        }
+        
+        .choose-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: var(--white);
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .choose-content h5 {
+            margin-bottom: 10px;
+            color: var(--dark-gray);
+        }
+        
+        .choose-content p {
+            margin: 0;
+            color: #666;
+        }
+        
+        .progress-item {
+            margin-bottom: 25px;
+        }
+        
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--dark-gray);
+        }
+        
+        .progress {
+            height: 10px;
+            border-radius: 10px;
+            background: #e0e0e0;
+        }
+        
+        .progress-bar {
+            background: var(--gradient);
+            border-radius: 10px;
+            transition: width 1.5s ease;
+        }
+        
+        /* Team Section */
+        .team-section {
+            background: var(--light-gray);
+        }
+        
+        .team-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+        }
+        
+        .team-image {
+            width: 100%;
+            height: 300px;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: var(--white);
+        }
+        
+        .team-content {
+            padding: 25px;
+        }
+        
+        .team-content h4 {
+            margin-bottom: 5px;
+            color: var(--dark-gray);
+        }
+        
+        .team-role {
+            color: var(--primary-gold);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .team-content p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            background: var(--light-gray);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 5px;
+            color: var(--dark-gray);
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--gradient);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+        
+        /* Service Areas */
+        .areas-section {
+            text-align: center;
+        }
+        
+        .area-badge {
+            display: inline-block;
+            background: var(--gradient);
+            color: var(--white);
+            padding: 12px 25px;
+            border-radius: 50px;
+            margin: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .area-badge:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.4);
+        }
+        
+        .area-badge.primary {
+            font-size: 1.2rem;
+            padding: 15px 35px;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: var(--gradient);
+            color: var(--white);
+            text-align: center;
+            padding: 60px 0;
+        }
+        
+        .cta-section h2 {
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+        
+        .btn-cta {
+            background: var(--white);
+            color: var(--primary-gold);
+            padding: 15px 50px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            color: var(--primary-gold);
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: var(--white);
+            padding: 60px 0 0;
+        }
+        
+        .footer h5 {
+            color: var(--light-gold);
+            margin-bottom: 20px;
+        }
+        
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer ul li a {
+            color: var(--white);
+            font-size: 15px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer ul li a:hover {
+            color: var(--light-gold);
+        }
+        
+        .footer-bottom {
+            background: #1a1a1a;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .developed-by {
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        
+        .developed-by a {
+            color: var(--light-gold);
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+        
+        .developed-by a:hover {
+            color: var(--primary-gold);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+        
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        .whatsapp-float:hover {
+            background: #128C7E;
+            color: var(--white);
+        }
+        
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: var(--gradient);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .back-to-top.show {
+            display: flex;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Announcement / Top Bar -->
+<div class="announcement-bar">
+    <i class="fas fa-gift"></i> Special Offer: Get 10% OFF on New Projects | Call Now: 8144383359
+</div>
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg" id="mainHeader">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="images/logo.png" alt="RC Rana Construction Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a href="tel:8144383359" class="btn btn-call"><i class="fas fa-phone-alt"></i> Call Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">About Us</li>
+                </ol>
+            </nav>
+            <h1>About RC Rana Construction</h1>
+        </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section class="section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="story-content">
+                        <div class="section-title">
+                            <h2>The Total Home Solution Provider</h2>
+                        </div>
+                        <p class="lead">Building Trust, Delivering Excellence Since 15+ Years</p>
+                        <p>RC Rana Construction & Developer has been a cornerstone of quality construction in Bargarh, Odisha, for over 15 years. We specialize in comprehensive construction solutions, offering services both with and without raw materials to suit every client's needs.</p>
+                        <p>Our journey began with a simple vision: to provide reliable, high-quality construction services that transform dreams into reality. Today, we stand proud with over 500+ successfully completed projects across Odisha, ranging from residential buildings to commercial complexes.</p>
+                        <p>Located at Railway Station Road, Bargarh 768028, we have become synonymous with trust, quality, and timely delivery in the construction industry.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="story-image">
+                        <img src="images/31.jpeg" alt="RC Rana Construction Site">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="section mission-vision-section">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2>Our Mission & Vision</h2>
+                <p class="lead">The Compass That Guides Our Journey</p>
+            </div>
+            
+            <div class="row g-5">
+                <!-- Mission Card -->
+                <div class="col-lg-6">
+                    <div class="mission-vision-card mission-card">
+                        <div class="mv-image-wrapper">
+                            <div class="mv-image">
+                                <img src="images/30.jpeg" alt="Our Mission">
+                                <div class="mv-overlay">
+                                    <div class="mv-icon">
+                                        <i class="fas fa-bullseye"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mv-content">
+                            <h3><i class="fas fa-bullseye me-2"></i>Our Mission</h3>
+                            <div class="mv-divider"></div>
+                            <p>To deliver world-class construction solutions that exceed client expectations while maintaining the highest standards of quality, safety, and sustainability. We are committed to building not just structures, but lasting relationships and communities that thrive.</p>
+                            <div class="mv-features">
+                                <div class="mv-feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Excellence in Every Project</span>
+                                </div>
+                                <div class="mv-feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Client-Centric Approach</span>
+                                </div>
+                                <div class="mv-feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Sustainable Construction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vision Card -->
+                <div class="col-lg-6">
+                    <div class="mission-vision-card vision-card">
+                        <div class="mv-image-wrapper">
+                            <div class="mv-image">
+                                <img src="images/36.jpeg" alt="Our Vision">
+                                <div class="mv-overlay">
+                                    <div class="mv-icon">
+                                        <i class="fas fa-eye"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mv-content">
+                            <h3><i class="fas fa-eye me-2"></i>Our Vision</h3>
+                            <div class="mv-divider"></div>
+                            <p>To be the most trusted and preferred construction company in Odisha, known for innovation, integrity, and excellence in every project we undertake. We envision a future where RC Rana Construction is synonymous with quality and reliability across the nation.</p>
+                            <div class="mv-features">
+                                <div class="mv-feature-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>Industry Leadership</span>
+                                </div>
+                                <div class="mv-feature-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>Innovation & Technology</span>
+                                </div>
+                                <div class="mv-feature-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>Nationwide Recognition</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section values-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Our Core Values</h2>
+                <p class="lead">The Principles That Guide Everything We Do</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h4>Quality First</h4>
+                        <p>We never compromise on quality. Every project is executed with the finest materials and expert craftsmanship to ensure lasting results.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>Customer Satisfaction</h4>
+                        <p>Our clients' happiness is our success. We listen, understand, and deliver exactly what our customers envision.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Timely Delivery</h4>
+                        <p>We respect deadlines and ensure every project is completed on schedule without compromising quality.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h4>Affordable Pricing</h4>
+                        <p>Quality construction doesn't have to break the bank. We offer competitive prices with flexible payment options.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Why Choose RC Rana Construction?</h2>
+                <p class="lead">What Makes Us Different From Others</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="choose-item">
+                        <div class="choose-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <div class="choose-content">
+                            <h5>Material Flexibility</h5>
+                            <p>Choose to build with your own materials or let us provide premium quality construction materials - we offer both options.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="choose-item">
+                        <div class="choose-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="choose-content">
+                            <h5>Licensed & Insured</h5>
+                            <p>Fully licensed construction company with comprehensive insurance coverage for your peace of mind.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="choose-item">
+                        <div class="choose-icon">
+                            <i class="fas fa-life-ring"></i>
+                        </div>
+                        <div class="choose-content">
+                            <h5>After-Sales Support</h5>
+                            <p>Our relationship doesn't end at project completion. We provide ongoing support and maintenance services.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4">
+                    <div class="choose-item">
+                        <div class="choose-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <div class="choose-content">
+                            <h5>Transparent Pricing</h5>
+                            <p>No hidden costs or surprises. We provide detailed quotations and maintain complete transparency throughout the project.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Progress Bars -->
+                    <div class="mt-4">
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Client Satisfaction</span>
+                                <span class="progress-value">100%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="100"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Quality Assurance</span>
+                                <span class="progress-value">98%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="98"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-item">
+                            <div class="progress-label">
+                                <span>Timely Delivery</span>
+                                <span class="progress-value">95%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="95"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Meet Our Expert Team</h2>
+                <p class="lead">Dedicated Professionals Behind Your Dream Projects</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="team-content">
+                            <h4>Manoj Rana</h4>
+                            <p class="team-role">Founder & CEO</p>
+                            <p>Visionary leader with 15+ years of construction industry experience, dedicated to delivering excellence in every project.</p>
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <div class="team-content">
+                            <h4>Project Engineering Team</h4>
+                            <p class="team-role">Senior Engineers</p>
+                            <p>Highly qualified civil engineers ensuring structural integrity and quality in every construction project.</p>
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="team-content">
+                            <h4>Construction Crew</h4>
+                            <p class="team-role">Skilled Workers</p>
+                            <p>Expert craftsmen and machine operators bringing precision and expertise to every construction task.</p>
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas Section -->
+    <section class="section areas-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>We Serve Across Odisha</h2>
+                <p class="lead">Bringing Quality Construction to Your Doorstep</p>
+            </div>
+            <div class="mt-4">
+                <span class="area-badge primary">Bargarh (Head Office)</span>
+            </div>
+            <div class="mt-3">
+                <span class="area-badge">Sambalpur</span>
+                <span class="area-badge">Jharsuguda</span>
+                <span class="area-badge">Rourkela</span>
+                <span class="area-badge">Balangir</span>
+                <span class="area-badge">Sundergarh</span>
+                <span class="area-badge">Bhubaneswar</span>
+                <span class="area-badge">Cuttack</span>
+                <span class="area-badge">Puri</span>
+                <span class="area-badge">Berhampur</span>
+                <span class="area-badge">Rayagada</span>
+            </div>
+            <div class="mt-4">
+                <p class="lead"><strong>Head Office:</strong> Railway Station Road, Bargarh 768028, Odisha</p>
+                <p class="text-muted">Serving residential, commercial, and industrial construction needs across the state</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Build Your Dream Project?</h2>
+            <p class="lead mb-4">Let's discuss how we can bring your vision to life</p>
+            <a href="contact.html" class="btn-cta">Contact Us Today</a>
+            <div class="mt-4">
+                <h4 class="text-white">Call Us Now</h4>
+                <p class="lead">
+                    <a href="tel:8144383359" class="text-white text-decoration-none">
+                        <i class="fas fa-phone-alt"></i> 8144383359
+                    </a> | 
+                    <a href="tel:9556853930" class="text-white text-decoration-none">
+                        9556853930
+                    </a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>About RC Rana Construction</h5>
+                    <p>Leading construction company in Bargarh, Odisha, offering complete building solutions with 15+ years of experience. We provide construction services with or without raw materials.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="services.html">Building Construction</a></li>
+                        <li><a href="services.html">Boundary Construction</a></li>
+                        <li><a href="services.html">Borewell Machine</a></li>
+                        <li><a href="services.html">JCB Services</a></li>
+                        <li><a href="services.html">Piling Machine</a></li>
+                        <li><a href="services.html">Equipment Rental</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt text-warning"></i>
+                            Railway Station Road, Bargarh 768028 (ODISHA)
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone text-warning"></i>
+                            <a href="tel:8144383359">8144383359</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone text-warning"></i>
+                            <a href="tel:9556853930">9556853930</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope text-warning"></i>
+                            <a href="mailto:manojconstructionpvtltd@gmail.com">manojconstructionpvtltd@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">&copy; 2026 RC Rana Construction & Developer. All Rights Reserved.</p>
+                <p class="developed-by">Developed by: <a href="https://maharishidigitalhub.com" target="_blank">Maharishi Digital Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918144383359" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Loading Screen
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('loading').style.opacity = '0';
+                setTimeout(function() {
+                    document.getElementById('loading').style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth Scrolling for Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        // Observe story sections
+        const storyContent = document.querySelector('.story-content');
+        const storyImage = document.querySelector('.story-image');
+        if (storyContent) observer.observe(storyContent);
+        if (storyImage) observer.observe(storyImage);
+
+        // Observe Mission & Vision Cards
+        document.querySelectorAll('.mission-vision-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Observe choose items with delay
+        document.querySelectorAll('.choose-item').forEach((item, index) => {
+            item.style.animationDelay = `${index * 0.1}s`;
+            observer.observe(item);
+        });
+
+        // Progress Bar Animation
+        const progressObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const progressBars = entry.target.querySelectorAll('.progress-bar');
+                    progressBars.forEach(bar => {
+                        const width = bar.getAttribute('data-width');
+                        setTimeout(() => {
+                            bar.style.width = width + '%';
+                        }, 200);
+                    });
+                    progressObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const progressItems = document.querySelectorAll('.progress-item');
+        progressItems.forEach(item => {
+            progressObserver.observe(item);
+        });
+
+        // Mobile Menu Close
+        const navLinks = document.querySelectorAll('.nav-link');
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth < 992) {
+                    const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+                        toggle: false
+                    });
+                    bsCollapse.hide();
+                }
+            });
+        });
+    </script>
+<script>
+const header = document.getElementById("mainHeader");
+const topBar = document.querySelector(".announcement-bar");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+        topBar.style.transform = "translateY(-100%)"; // top bar hide on scroll
+        header.classList.add("sticky");
+    } else {
+        topBar.style.transform = "translateY(0)";
+        header.classList.remove("sticky");
+    }
+});
+</script>
+</body>
+</html>

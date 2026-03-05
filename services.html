@@ -1,0 +1,1362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete construction services including building, boundary construction, JCB, borewell machine, piling machine, and generator rental in Bargarh, Odisha. With/without material options.">
+    <meta name="keywords" content="construction services Bargarh, JCB services, borewell machine, piling machine, boundary construction, building construction with material">
+    <title>Construction Services in Bargarh | JCB, Borewell, Piling Machine | RC Rana</title>
+    
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/logo.png" type="image/png">
+    
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --light-gold: #F4C430;
+            --dark-gray: #2C2C2C;
+            --light-gray: #f8f9fa;
+            --white: #FFFFFF;
+            --gradient: linear-gradient(135deg, #D4AF37 0%, #F4C430 100%);
+            overflow-x: hidden;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        
+/* Top bar normal flow me, fixed nahi */
+.announcement-bar {
+    background: var(--gradient);
+    color: var(--white);
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+/* Header default me normal, fixed nahi */
+.navbar {
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: top 0.3s ease;
+}
+
+/* Sticky state */
+.navbar.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+}
+
+/* Content jump na kare isliye spacing */
+.sticky + .content {
+    margin-top: 80px;
+}
+        
+        .navbar.scrolled {
+            padding: 5px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+        
+        .navbar-brand img {
+            height: 70px;
+            transition: height 0.3s ease;
+        }
+        
+        .navbar.scrolled .navbar-brand img {
+            height: 60px;
+        }
+        
+        .nav-link {
+            color: var(--dark-gray);
+            font-weight: 600;
+            margin: 0 15px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary-gold);
+        }
+        
+        .btn-call {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            border: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .btn-call:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Page Header */
+        .page-header {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/service-banner.jpeg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            animation: fadeInDown 1s ease;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .breadcrumb {
+            background: transparent;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .breadcrumb-item {
+            color: var(--light-gold);
+            font-weight: 600;
+        }
+
+        .breadcrumb-item.active {
+            color: var(--white);
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            color: var(--white);
+        }
+
+        .breadcrumb-item a {
+            color: var(--light-gold);
+            text-decoration: none;
+        }
+
+        /* Section */
+        .section {
+            padding: 20px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        /* Service Detail Block */
+        .service-detail {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+            margin-bottom: 60px;
+            transition: transform 0.3s ease;
+        }
+
+        .service-detail:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.2);
+        }
+
+        .service-detail-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .service-detail:nth-child(even) .service-detail-content {
+            flex-direction: row-reverse;
+        }
+
+        .service-detail-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .service-detail-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .service-detail-text {
+            flex: 1;
+            padding: 40px;
+            min-width: 300px;
+        }
+
+        .service-icon-badge {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .service-icon-badge i {
+            font-size: 2rem;
+            color: var(--white);
+        }
+
+        .service-detail-text h3 {
+            font-size: 2rem;
+            color: var(--dark-gray);
+            margin-bottom: 20px;
+        }
+
+        .service-detail-text p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .service-features {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .service-features li {
+            padding: 10px 0;
+            color: var(--dark-gray);
+            display: flex;
+            align-items: center;
+        }
+
+        .service-features li i {
+            color: var(--primary-gold);
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .btn-quote {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .btn-quote:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+            color: var(--white);
+        }
+
+        /* Material Options Section */
+        .material-options {
+            background: var(--light-gray);
+        }
+
+        .material-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .material-tab {
+            padding: 15px 40px;
+            background: var(--white);
+            border: 2px solid var(--primary-gold);
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .material-tab.active {
+            background: var(--gradient);
+            color: var(--white);
+        }
+
+        .material-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .material-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .material-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .material-card h3 {
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+
+        .material-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .material-card ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .material-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .material-card ul li i {
+            color: var(--primary-gold);
+            margin-right: 10px;
+        }
+
+        /* Process Section */
+        .process-section {
+            background: var(--white);
+        }
+
+        .process-timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 60px;
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.6s ease;
+        }
+
+        .process-step.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .process-step:nth-child(even) {
+            flex-direction: row-reverse;
+            transform: translateX(50px);
+        }
+
+        .process-step:nth-child(even).animate {
+            transform: translateX(0);
+        }
+
+        .process-number {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--white);
+            flex-shrink: 0;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .process-content {
+            background: var(--light-gray);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 0 30px;
+            flex: 1;
+        }
+
+        .process-content h4 {
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+
+        .process-content p {
+            color: #666;
+            margin: 0;
+        }
+
+        /* Equipment Gallery */
+        .equipment-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: pointer;
+            height: 250px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: var(--white);
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        .whatsapp-float:hover {
+            background: #128C7E;
+            color: var(--white);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: var(--gradient);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .back-to-top.show {
+            display: flex;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Loading Animation */
+        .loading-spinner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 5px solid var(--light-gray);
+            border-top: 5px solid var(--primary-gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: var(--white);
+            padding: 60px 0 0;
+        }
+        
+        .footer h5 {
+            color: var(--light-gold);
+            margin-bottom: 20px;
+        }
+        
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer ul li a {
+            color: var(--white);
+            font-size: 15px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer ul li a:hover {
+            color: var(--light-gold);
+        }
+        
+        .footer-bottom {
+            background: #1a1a1a;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .developed-by {
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        
+        .developed-by a {
+            color: var(--light-gold);
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+        
+        .developed-by a:hover {
+            color: var(--primary-gold);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .service-detail-content {
+                flex-direction: column !important;
+            }
+
+            .service-detail-image,
+            .service-detail-text {
+                min-width: 100%;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .process-step,
+            .process-step:nth-child(even) {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .process-content {
+                margin: 20px 0 0 0;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .announcement-bar {
+                display: none;
+            }
+            
+            .page-header h1 {
+                font-size: 20px;
+            }
+            
+            .navbar-brand img {
+                height: 60px;
+            }
+            
+            .section-title h2{
+                font-size: 22px !important;
+            }
+            
+            .page-header{
+                height: 200px;
+            }
+            
+            .section-title h2::after{
+                width: 60px;
+                left: 75px;
+            }
+            
+            .footer h5 {
+                font-size: 16px !important;
+            }
+            
+            .footer ul li a {
+                font-size: 13px !important;
+            }
+            
+            .footer-bottom p {
+                font-size: 12px !important;
+            }
+            
+            .footer{
+                text-align: center !important;
+            }
+            
+            .footer-bottom{
+                margin-top: 0px !important;
+            }
+            
+            .back-to-top{
+                right: 10px !important;
+            }
+            
+            .whatsapp-float{
+                right: 10px !important;
+            }
+            
+            .service-detail-image img {
+                height: 250px !important;
+            }
+            
+            .service-detail-text h3 {
+                font-size: 22px !important;
+            }
+            
+            .service-detail-text{
+                padding: 20px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Announcement / Top Bar -->
+<div class="announcement-bar">
+    <i class="fas fa-gift"></i> Special Offer: Get 10% OFF on New Projects | Call Now: 8144383359
+</div>
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg" id="mainHeader">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="images/logo.png" alt="RC Rana Construction Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link " href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a href="tel:8144383359" class="btn btn-call"><i class="fas fa-phone-alt"></i> Call Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">Services</li>
+                </ol>
+            </nav>
+            <h1>Our Construction Services</h1>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comprehensive Construction Solutions</h2>
+                <p>RC Rana Construction & Developer offers complete construction services in Bargarh, Odisha. From building construction to heavy machinery services, we provide end-to-end solutions with or without raw materials. Our experienced team and modern equipment ensure quality work delivered on time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <!-- Building Construction -->
+            <div class="service-detail">
+                <div class="service-detail-content">
+                    <div class="service-detail-image">
+                        <img src="images/26.jpeg" alt="Building Construction Service">
+                    </div>
+                    <div class="service-detail-text">
+                        <div class="service-icon-badge">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Building Construction</h3>
+                        <p>Complete residential and commercial building construction services in Bargarh and across Odisha. We handle everything from foundation to finishing with expertise and precision.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Residential Building Construction</li>
+                            <li><i class="fas fa-check-circle"></i> Commercial Complex Development</li>
+                            <li><i class="fas fa-check-circle"></i> Multi-story Buildings</li>
+                            <li><i class="fas fa-check-circle"></i> Complete Turnkey Projects</li>
+                            <li><i class="fas fa-check-circle"></i> Quality Materials & Workmanship</li>
+                            <li><i class="fas fa-check-circle"></i> With/Without Material Options</li>
+                        </ul>
+                        <a href="contact.html" class="btn-quote">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boundary Construction -->
+            <div class="service-detail">
+                <div class="service-detail-content">
+                    <div class="service-detail-image">
+                        <img src="images/19.jpeg" alt="Boundary Construction Service">
+                    </div>
+                    <div class="service-detail-text">
+                        <div class="service-icon-badge">
+                            <i class="fas fa-border-all"></i>
+                        </div>
+                        <h3>Boundary Construction</h3>
+                        <p>Strong and durable boundary wall construction for residential, commercial, and industrial properties. We ensure security and aesthetic appeal with our expert boundary construction services.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Compound Wall Construction</li>
+                            <li><i class="fas fa-check-circle"></i> Security Boundary Walls</li>
+                            <li><i class="fas fa-check-circle"></i> Decorative Boundary Designs</li>
+                            <li><i class="fas fa-check-circle"></i> Industrial Perimeter Walls</li>
+                            <li><i class="fas fa-check-circle"></i> Height Customization Available</li>
+                            <li><i class="fas fa-check-circle"></i> Strong Foundation Work</li>
+                        </ul>
+                        <a href="contact.html" class="btn-quote">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Borewell Machine -->
+            <div class="service-detail">
+                <div class="service-detail-content">
+                    <div class="service-detail-image">
+                        <img src="images/borewell-machine.jpeg" alt="Borewell Machine Service">
+                    </div>
+                    <div class="service-detail-text">
+                        <div class="service-icon-badge">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3>Borewell Machine Services</h3>
+                        <p>Professional borewell drilling services for residential, agricultural, and industrial water supply needs. Our modern borewell machines can drill to various depths ensuring reliable water sources.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Deep Borewell Drilling</li>
+                            <li><i class="fas fa-check-circle"></i> Water Well Development</li>
+                            <li><i class="fas fa-check-circle"></i> Agricultural Water Supply</li>
+                            <li><i class="fas fa-check-circle"></i> Industrial Borewell Solutions</li>
+                            <li><i class="fas fa-check-circle"></i> Modern Drilling Equipment</li>
+                            <li><i class="fas fa-check-circle"></i> Experienced Operators</li>
+                        </ul>
+                        <a href="contact.html" class="btn-quote">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JCB Services -->
+            <div class="service-detail">
+                <div class="service-detail-content">
+                    <div class="service-detail-image">
+                        <img src="images/jcb-services.jpeg" alt="JCB Services">
+                    </div>
+                    <div class="service-detail-text">
+                        <div class="service-icon-badge">
+                            <i class="fas fa-truck-monster"></i>
+                        </div>
+                        <h3>JCB & Earthmoving Services</h3>
+                        <p>Complete JCB services for excavation, earthmoving, leveling, and loading operations. Our fleet of modern JCB equipment handles all types of earth work with efficiency and precision.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Site Excavation Work</li>
+                            <li><i class="fas fa-check-circle"></i> Land Leveling & Grading</li>
+                            <li><i class="fas fa-check-circle"></i> Foundation Digging</li>
+                            <li><i class="fas fa-check-circle"></i> Material Loading/Unloading</li>
+                            <li><i class="fas fa-check-circle"></i> Road Construction Support</li>
+                            <li><i class="fas fa-check-circle"></i> Debris Removal Services</li>
+                        </ul>
+                        <a href="contact.html" class="btn-quote">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Piling Machine -->
+            <div class="service-detail">
+                <div class="service-detail-content">
+                    <div class="service-detail-image">
+                        <img src="images/piling-machine.jpeg" alt="Piling Machine Service">
+                    </div>
+                    <div class="service-detail-text">
+                        <div class="service-icon-badge">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <h3>Piling Machine Services</h3>
+                        <p>Professional foundation piling services for strong and stable building foundations. Our piling machines ensure deep and secure foundations for all types of construction projects.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Deep Foundation Piling</li>
+                            <li><i class="fas fa-check-circle"></i> Building Foundation Work</li>
+                            <li><i class="fas fa-check-circle"></i> Bridge Foundation Piling</li>
+                            <li><i class="fas fa-check-circle"></i> Industrial Foundation Solutions</li>
+                            <li><i class="fas fa-check-circle"></i> Strong Structural Support</li>
+                            <li><i class="fas fa-check-circle"></i> Modern Piling Equipment</li>
+                        </ul>
+                        <a href="contact.html" class="btn-quote">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Equipment Rental -->
+            <div class="service-detail">
+                <div class="service-detail-content">
+                    <div class="service-detail-image">
+                        <img src="images/rental-equipment.jpeg" alt="Equipment Rental Service">
+                    </div>
+                    <div class="service-detail-text">
+                        <div class="service-icon-badge">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Construction Equipment Rental</h3>
+                        <p>Rent heavy construction machinery and equipment for your projects. We offer diger machines, pani tankers, generator DG sets, and more equipment on rental basis with experienced operators.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Diger Machine Rental</li>
+                            <li><i class="fas fa-check-circle"></i> Pani Tanker Services</li>
+                            <li><i class="fas fa-check-circle"></i> Generator DG Rental</li>
+                            <li><i class="fas fa-check-circle"></i> JCB Equipment Rental</li>
+                            <li><i class="fas fa-check-circle"></i> Flexible Rental Terms</li>
+                            <li><i class="fas fa-check-circle"></i> Well-Maintained Equipment</li>
+                        </ul>
+                        <a href="contact.html" class="btn-quote">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Material Options Section -->
+    <section class="section material-options">
+        <div class="container">
+            <div class="section-title">
+                <h2>Flexible Material Options</h2>
+                <p>Choose the option that suits your budget and requirements</p>
+            </div>
+            
+            <div class="material-tabs">
+                <div class="material-tab active" data-tab="with-material">
+                    <i class="fas fa-box"></i> With Material
+                </div>
+                <div class="material-tab" data-tab="without-material">
+                    <i class="fas fa-toolbox"></i> Without Material
+                </div>
+            </div>
+
+            <div class="material-content active" id="with-material">
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="material-card">
+                            <h3><i class="fas fa-check-circle"></i> With Material Package</h3>
+                            <p>We provide complete construction services including all raw materials, labor, and equipment. This is a hassle-free, turnkey solution for your project.</p>
+                            <ul>
+                                <li><i class="fas fa-star"></i> All construction materials</li>
+                                <li><i class="fas fa-star"></i> Skilled labor force</li>
+                                <li><i class="fas fa-star"></i> All construction equipment</li>
+                                <li><i class="fas fa-star"></i> Complete project management</li>
+                                <li><i class="fas fa-star"></i> Fixed project cost</li>
+                                <li><i class="fas fa-star"></i> Quality assurance guarantee</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="material-card">
+                            <h3><i class="fas fa-info-circle"></i> Benefits</h3>
+                            <ul>
+                                <li><i class="fas fa-thumbs-up"></i> No material sourcing hassle</li>
+                                <li><i class="fas fa-thumbs-up"></i> Quality materials guaranteed</li>
+                                <li><i class="fas fa-thumbs-up"></i> Time-saving solution</li>
+                                <li><i class="fas fa-thumbs-up"></i> Single point of contact</li>
+                                <li><i class="fas fa-thumbs-up"></i> Better price negotiation</li>
+                                <li><i class="fas fa-thumbs-up"></i> Complete project transparency</li>
+                                <li><i class="fas fa-thumbs-up"></i> Warranty on materials</li>
+                                <li><i class="fas fa-thumbs-up"></i> Professional supervision</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="material-content" id="without-material">
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="material-card">
+                            <h3><i class="fas fa-check-circle"></i> Without Material Package</h3>
+                            <p>We provide skilled labor, equipment, and supervision. You arrange and provide the construction materials as per your choice and budget.</p>
+                            <ul>
+                                <li><i class="fas fa-star"></i> Skilled labor force</li>
+                                <li><i class="fas fa-star"></i> Expert supervision</li>
+                                <li><i class="fas fa-star"></i> Construction equipment</li>
+                                <li><i class="fas fa-star"></i> Project management</li>
+                                <li><i class="fas fa-star"></i> Technical guidance</li>
+                                <li><i class="fas fa-star"></i> Quality workmanship</li>
+                                <li><i class="fas fa-star"></i> Timely completion</li>
+                                <li><i class="fas fa-star"></i> Safety compliance</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="material-card">
+                            <h3><i class="fas fa-info-circle"></i> Benefits</h3>
+                            <ul>
+                                <li><i class="fas fa-thumbs-up"></i> Control over material quality</li>
+                                <li><i class="fas fa-thumbs-up"></i> Budget flexibility</li>
+                                <li><i class="fas fa-thumbs-up"></i> Choose your own suppliers</li>
+                                <li><i class="fas fa-thumbs-up"></i> Cost-effective option</li>
+                                <li><i class="fas fa-thumbs-up"></i> Material customization</li>
+                                <li><i class="fas fa-thumbs-up"></i> Direct vendor relationships</li>
+                                <li><i class="fas fa-thumbs-up"></i> Professional execution</li>
+                                <li><i class="fas fa-thumbs-up"></i> Transparent labor costs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>How We Work - 4 Simple Steps</h2>
+                <p>Our streamlined process ensures smooth project execution</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <div class="process-content">
+                        <h4><i class="fas fa-comments"></i> Consultation</h4>
+                        <p>Initial consultation to understand your project requirements, budget, and timeline. We visit your site and discuss all project details thoroughly.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <div class="process-content">
+                        <h4><i class="fas fa-file-invoice-dollar"></i> Planning & Quote</h4>
+                        <p>Detailed project planning, design suggestions, and transparent cost estimation. We provide a comprehensive quote covering all aspects of your project.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <div class="process-content">
+                        <h4><i class="fas fa-hard-hat"></i> Execution</h4>
+                        <p>Professional project execution with skilled labor, quality materials, and modern equipment. Regular updates and quality checks throughout the construction process.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">4</div>
+                    <div class="process-content">
+                        <h4><i class="fas fa-key"></i> Handover</h4>
+                        <p>Final inspection, quality assurance, and project handover. We ensure everything is completed to your satisfaction with proper documentation and warranty.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Gallery -->
+    <section class="section" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Equipment Fleet</h2>
+                <p>Modern machinery for efficient construction</p>
+            </div>
+            
+            <div class="equipment-gallery">
+                <div class="gallery-item">
+                    <img src="images/jcb-equipment.jpeg" alt="JCB Equipment">
+                    <div class="gallery-overlay">
+                        <h5>JCB Equipment</h5>
+                        <p>Modern JCB for earthmoving</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/borewell-drilling.jpeg" alt="Borewell Machine">
+                    <div class="gallery-overlay">
+                        <h5>Borewell Machine</h5>
+                        <p>Professional drilling equipment</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/piling-machine.jpeg" alt="Piling Machine">
+                    <div class="gallery-overlay">
+                        <h5>Piling Machine</h5>
+                        <p>Foundation piling equipment</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/water-tanker.jpeg" alt="Water Tanker">
+                    <div class="gallery-overlay">
+                        <h5>Pani Tanker</h5>
+                        <p>Water supply tankers</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/generator-d6.jpeg" alt="Generator">
+                    <div class="gallery-overlay">
+                        <h5>Generator DG</h5>
+                        <p>Power backup solutions</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/rental-equipment.jpeg" alt="Construction Equipment">
+                    <div class="gallery-overlay">
+                        <h5>Construction Tools</h5>
+                        <p>Various equipment available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--gradient); color: var(--white); text-align: center; padding: 80px 0;">
+        <div class="container">
+            <h2 style="color: var(--white);">Get Started with Your Project Today!</h2>
+            <p class="lead mb-4">Contact us for a free consultation and detailed quote</p>
+            <a href="contact.html" class="btn-quote" style="background: var(--white); color: var(--primary-gold);">Contact Us Now</a>
+            <div class="mt-4">
+                <h4 class="text-white">Call Us Directly</h4>
+                <p class="lead">
+                    <a href="tel:8144383359" class="text-white text-decoration-none"><i class="fas fa-phone-alt"></i> 8144383359</a> | 
+                    <a href="tel:9556853930" class="text-white text-decoration-none">9556853930</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>About RC Rana Construction</h5>
+                    <p>Leading construction company in Bargarh, Odisha, offering complete building solutions with 15+ years of experience. We provide construction services with or without raw materials.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="services.html">Building Construction</a></li>
+                        <li><a href="services.html">Boundary Construction</a></li>
+                        <li><a href="services.html">Borewell Machine</a></li>
+                        <li><a href="services.html">JCB Services</a></li>
+                        <li><a href="services.html">Piling Machine</a></li>
+                        <li><a href="services.html">Equipment Rental</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt text-warning"></i>
+                            Railway Station Road, Bargarh 768028 (ODISHA)
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone text-warning"></i>
+                            <a href="tel:8144383359">8144383359</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone text-warning"></i>
+                            <a href="tel:9556853930">9556853930</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope text-warning"></i>
+                            <a href="mailto:manojconstructionpvtltd@gmail.com">manojconstructionpvtltd@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">&copy; 2026 RC Rana Construction & Developer. All Rights Reserved.</p>
+                <p class="developed-by">Developed by: <a href="https://maharishidigitalhub.com" target="_blank">Maharishi Digital Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918144383359" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Loading Screen
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('loading').style.opacity = '0';
+                setTimeout(function() {
+                    document.getElementById('loading').style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Material Tabs
+        const materialTabs = document.querySelectorAll('.material-tab');
+        const materialContents = document.querySelectorAll('.material-content');
+
+        materialTabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                const targetTab = this.getAttribute('data-tab');
+                
+                materialTabs.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                materialContents.forEach(content => {
+                    content.classList.remove('active');
+                    if (content.id === targetTab) {
+                        content.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Process Steps Animation
+        const processObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll('.process-step').forEach(step => {
+            processObserver.observe(step);
+        });
+
+        // Smooth Scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile Menu Close
+        const navLinks = document.querySelectorAll('.nav-link');
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth < 992) {
+                    const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+                        toggle: false
+                    });
+                    bsCollapse.hide();
+                }
+            });
+        });
+    </script>
+    <script>
+const header = document.getElementById("mainHeader");
+const topBar = document.querySelector(".announcement-bar");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+        topBar.style.transform = "translateY(-100%)"; // top bar hide on scroll
+        header.classList.add("sticky");
+    } else {
+        topBar.style.transform = "translateY(0)";
+        header.classList.remove("sticky");
+    }
+});
+</script>
+</body>
+</html>

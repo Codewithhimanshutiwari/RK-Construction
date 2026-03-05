@@ -1,0 +1,1894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View our completed building construction, boundary construction, and infrastructure projects in Bargarh and across Odisha. Quality construction work showcase.">
+    <meta name="keywords" content="construction projects Bargarh, building projects Odisha, construction portfolio">
+    <title>Our Construction Projects in Bargarh | RC Rana Portfolio</title>
+    
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/logo.png" type="image/png">
+    
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --light-gold: #F4C430;
+            --dark-gray: #2C2C2C;
+            --light-gray: #f8f9fa;
+            --white: #FFFFFF;
+            --gradient: linear-gradient(135deg, #D4AF37 0%, #F4C430 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        
+         /* Announcement Bar */
+        .announcement-bar {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 10px 0;
+            font-size: 14px;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        @media (max-width: 767px) {
+            .announcement-bar {
+                display: none;
+            }
+        }
+        
+        /* Navigation */
+        .navbar {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .navbar.scrolled {
+            padding: 5px 0;
+        }
+        
+        .navbar-brand img {
+            height: 70px;
+            transition: height 0.3s ease;
+        }
+        
+        .navbar.scrolled .navbar-brand img {
+            height: 60px;
+        }
+        
+        .nav-link {
+            color: var(--dark-gray);
+            font-weight: 600;
+            margin: 0 15px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary-gold);
+        }
+        
+        .btn-call {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            border: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .btn-call:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Page Header */
+        .page-header {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/project-banner.jpeg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            animation: fadeInDown 1s ease;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .breadcrumb {
+            background: transparent;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .breadcrumb-item {
+            color: var(--light-gold);
+            font-weight: 600;
+        }
+
+        .breadcrumb-item.active {
+            color: var(--white);
+        }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+            color: var(--white);
+        }
+
+        .breadcrumb-item a {
+            color: var(--light-gold);
+            text-decoration: none;
+        }
+
+        /* Section */
+        .section {
+            padding: 20px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        /* Filter Tabs */
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            padding: 12px 30px;
+            background: var(--white);
+            border: 2px solid var(--primary-gold);
+            border-radius: 50px;
+            color: var(--dark-gray);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--gradient);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Project Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            height: 250px;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .project-card.hidden {
+            display: none;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+        }
+
+        .project-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover .project-image {
+            transform: scale(1.1);
+        }
+
+        .project-overlay {
+            position: absolute;
+            bottom: -100%;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            color: var(--white);
+            padding: 30px;
+            transition: bottom 0.4s ease;
+        }
+
+        .project-card:hover .project-overlay {
+            bottom: 0;
+        }
+
+        .project-category {
+            display: inline-block;
+            background: var(--gradient);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .project-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
+
+        .project-location {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-bottom: 15px;
+        }
+
+        .project-btn {
+            background: var(--white);
+            color: var(--primary-gold);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 14px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .project-btn:hover {
+            background: var(--primary-gold);
+            color: var(--white);
+        }
+
+        /* Featured Projects */
+        .featured-section {
+            background: var(--light-gray);
+        }
+
+        .featured-project {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-bottom: 50px;
+        }
+
+        .featured-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: stretch;
+        }
+
+        .featured-project:nth-child(even) .featured-content {
+            flex-direction: row-reverse;
+        }
+
+        .featured-image {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-image-container {
+            width: 100%;
+            height: 450px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .main-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .featured-gallery {
+            display: flex;
+            gap: 10px;
+            padding: 15px;
+            background: #f5f5f5;
+        }
+
+        .gallery-thumb {
+            flex: 1;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 3px solid transparent;
+        }
+
+        .gallery-thumb:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-gold);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .gallery-thumb.active {
+            border-color: var(--primary-gold);
+            opacity: 0.7;
+        }
+
+        .featured-text {
+            flex: 1;
+            padding: 50px;
+            min-width: 300px;
+        }
+
+        .featured-badge {
+            display: inline-block;
+            background: var(--gradient);
+            color: var(--white);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .featured-badge i {
+            margin-right: 5px;
+        }
+
+        .featured-text h3 {
+            font-size: 2rem;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .project-details {
+            margin: 25px 0;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .detail-item i {
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+            width: 30px;
+            flex-shrink: 0;
+        }
+
+        .detail-item strong {
+            color: var(--dark-gray);
+            margin-right: 5px;
+        }
+
+        .featured-description {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .project-highlights {
+            margin: 25px 0;
+        }
+
+        .project-highlights h4 {
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        .project-highlights h4 i {
+            color: var(--primary-gold);
+        }
+
+        .project-highlights ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-highlights li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .project-highlights li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--primary-gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .client-feedback {
+            background: var(--light-gray);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border-left: 4px solid var(--primary-gold);
+        }
+
+        .client-feedback p {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 10px;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .client-name {
+            font-weight: 600;
+            color: var(--dark-gray);
+            display: block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Tablet Responsive */
+        @media (max-width: 992px) {
+            .section {
+                padding: 60px 0;
+            }
+
+            .section-title {
+                margin-bottom: 40px;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .featured-text {
+                padding: 40px;
+            }
+
+            .featured-text h3 {
+                font-size: 1.7rem;
+            }
+
+            .main-image-container {
+                height: 380px;
+            }
+
+            .gallery-thumb {
+                height: 90px;
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .section {
+                padding: 40px 0;
+            }
+
+            .section-title {
+                margin-bottom: 30px;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .section-title p {
+                font-size: 1rem;
+            }
+
+            .featured-project {
+                border-radius: 15px;
+                margin-bottom: 30px;
+            }
+
+            .featured-content {
+                flex-direction: column !important;
+            }
+
+            .featured-image {
+                min-width: 100%;
+            }
+
+            .main-image-container {
+                height: 280px;
+            }
+
+            .featured-gallery {
+                padding: 10px;
+                gap: 8px;
+            }
+
+            .gallery-thumb {
+                height: 70px;
+                border-radius: 6px;
+                border-width: 2px;
+            }
+
+            .gallery-thumb:hover {
+                transform: translateY(-3px);
+            }
+
+            .featured-text {
+                padding: 25px 20px;
+                min-width: 100%;
+            }
+
+            .featured-badge {
+                padding: 6px 15px;
+                font-size: 0.85rem;
+                margin-bottom: 15px;
+            }
+
+            .featured-text h3 {
+                font-size: 1.4rem;
+                margin-bottom: 12px;
+            }
+
+            .project-details {
+                margin: 20px 0;
+            }
+
+            .detail-item {
+                margin-bottom: 12px;
+                font-size: 0.9rem;
+                flex-wrap: wrap;
+            }
+
+            .detail-item i {
+                font-size: 1rem;
+                width: 25px;
+            }
+
+            .featured-description {
+                font-size: 0.95rem;
+                line-height: 1.7;
+                margin-bottom: 15px;
+            }
+
+            .project-highlights {
+                margin: 20px 0;
+            }
+
+            .project-highlights h4 {
+                font-size: 1rem;
+                margin-bottom: 12px;
+            }
+
+            .project-highlights li {
+                padding: 6px 0;
+                padding-left: 25px;
+                font-size: 0.9rem;
+            }
+
+            .project-highlights li:before {
+                font-size: 1rem;
+            }
+
+            .client-feedback {
+                padding: 15px;
+                margin-top: 15px;
+                border-left-width: 3px;
+            }
+
+            .client-feedback p {
+                font-size: 0.9rem;
+                line-height: 1.5;
+            }
+
+            .client-name {
+                font-size: 0.85rem;
+                margin-top: 8px;
+            }
+        }
+
+        /* Small Mobile Responsive */
+        @media (max-width: 480px) {
+            .section {
+                padding: 30px 0;
+            }
+            .detail-item{
+                font-size: 10px !important;
+            }
+
+            .section-title h2 {
+                font-size: 1.5rem;
+            }
+
+            .section-title p {
+                font-size: 0.9rem;
+            }
+
+            .featured-project {
+                border-radius: 12px;
+                margin-bottom: 25px;
+            }
+
+            .main-image-container {
+                height: 220px;
+            }
+
+            .featured-gallery {
+                padding: 10px;
+                gap: 6px;
+            }
+
+            .gallery-thumb {
+                height: 60px;
+                border-radius: 5px;
+            }
+
+            .featured-text {
+                padding: 20px 15px;
+            }
+
+            .featured-badge {
+                padding: 5px 12px;
+                font-size: 0.8rem;
+            }
+
+            .featured-text h3 {
+                font-size: 15px;
+            }
+
+            .detail-item {
+                font-size: 0.85rem;
+                margin-bottom: 10px;
+            }
+
+            .detail-item i {
+                font-size: 0.9rem;
+                width: 22px;
+            }
+
+            .featured-description {
+                font-size: 12px;
+                line-height: 1.6;
+            }
+
+            .project-highlights h4 {
+                font-size: 14px;
+            }
+
+            .project-highlights li {
+                font-size: 0.85rem;
+                padding: 5px 0;
+                padding-left: 22px;
+            }
+
+            .client-feedback {
+                padding: 12px;
+            }
+
+            .client-feedback p {
+                font-size: 0.85rem;
+            }
+
+            .client-name {
+                font-size: 0.8rem;
+            }
+        }
+
+        /* Extra Small Mobile */
+        @media (max-width: 360px) {
+            .main-image-container {
+                height: 200px;
+            }
+
+            .gallery-thumb {
+                height: 55px;
+            }
+
+            .featured-text h3 {
+                font-size: 14px;
+            }
+        }
+
+        /* Statistics Section */
+        .stats-section {
+            background: var(--gradient);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .stat-box {
+            padding: 30px;
+        }
+
+        .stat-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        /* Client Logos */
+        .clients-section {
+            background: var(--white);
+        }
+
+        .client-logos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            align-items: center;
+        }
+
+        .client-logo {
+            background: var(--light-gray);
+            padding: 30px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 120px;
+            transition: all 0.3s ease;
+            filter: grayscale(100%);
+        }
+
+        .client-logo:hover {
+            filter: grayscale(0%);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .client-logo img {
+            max-width: 100%;
+            max-height: 80px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--gradient);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: var(--white);
+            margin-bottom: 30px;
+        }
+
+        .btn-cta {
+            background: var(--white);
+            color: var(--primary-gold);
+            padding: 15px 50px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            color: var(--primary-gold);
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        .whatsapp-float:hover {
+            background: #128C7E;
+            color: var(--white);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: var(--gradient);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .back-to-top.show {
+            display: flex;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: var(--white);
+            padding: 60px 0 0;
+        }
+        
+        .footer h5 {
+            color: var(--light-gold);
+            margin-bottom: 20px;
+        }
+        
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer ul li a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer ul li a:hover {
+            color: var(--light-gold);
+        }
+        
+        .footer-bottom {
+            background: #1a1a1a;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .developed-by {
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        
+        .developed-by a {
+            color: var(--light-gold);
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+        
+        .developed-by a:hover {
+            color: var(--primary-gold);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+         @media (max-width: 576px) {
+            .page-header h1 {
+                font-size: 20px;
+            }
+            .lead{
+                font-size: 14px !important;
+            }            
+             .navbar-brand img {
+                height: 60px;
+            }
+            .section-title h2{
+                font-size: 22px !important;
+            }
+            .page-header{
+                height: 200px;
+            }
+            .section-title h2::after{
+                width: 60px;
+                left: 75px;
+            }
+            .cta-section h2 {
+                font-size: 20px !important;
+                margin-bottom: 10px !important;
+            }
+            .cta-section {
+                padding: 30px 0 !important;
+            }
+            .cta-section p{
+                font-size: 14px !important;
+            }
+            .footer h5 {
+                font-size: 16px !important;
+            
+            }
+            .footer ul li a {
+                font-size: 13px !important;
+            }
+            .footer-bottom p {
+                font-size: 12px !important;
+            }
+            .footer{
+                text-align: center !important;
+            }
+            .footer-bottom{
+                margin-top: 0px !important;
+            }
+            .back-to-top{
+                right: 10px !important;
+            }
+            .whatsapp-float{
+                right: 10px !important;
+            }                      
+         }
+
+        /* Loading Animation for Projects */
+        .project-card {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .project-card:nth-child(1) { animation-delay: 0.1s; }
+        .project-card:nth-child(2) { animation-delay: 0.2s; }
+        .project-card:nth-child(3) { animation-delay: 0.3s; }
+        .project-card:nth-child(4) { animation-delay: 0.4s; }
+        .project-card:nth-child(5) { animation-delay: 0.5s; }
+        .project-card:nth-child(6) { animation-delay: 0.6s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+    </style>
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <i class="fas fa-gift"></i> Special Offer: Get 10% OFF on New Projects | Call Now: 8144383359
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.png" alt="RC Rana Construction Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="tel:8144383359" class="btn btn-call">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">Projects</li>
+                </ol>
+            </nav>
+            <h1>Our Completed Projects</h1>
+        </div>
+    </section>
+
+<!-- Filter Tabs -->
+<section class="section">
+    <div class="container">
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All Projects
+            </button>
+            <button class="filter-btn" data-filter="building">
+                <i class="fas fa-building"></i> Building Construction
+            </button>
+            <button class="filter-btn" data-filter="boundary">
+                <i class="fas fa-border-all"></i> Boundary
+            </button>
+            <button class="filter-btn" data-filter="commercial">
+                <i class="fas fa-store"></i> Commercial
+            </button>
+            <button class="filter-btn" data-filter="residential">
+                <i class="fas fa-home"></i> Residential
+            </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+            <!-- PROJECT 1 - Under Construction Building -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/1.jpeg" alt="Building Under Construction" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Modern Building Foundation</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bargarh, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 - Modern Red & White Building -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/2.jpeg" alt="Modern Residential Building" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Contemporary Facade Design</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sambalpur, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 - Steel Reinforcement Structure -->
+            <div class="project-card" data-category="building">
+                <img src="images/3.jpeg" alt="Steel Reinforcement Work" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Building Construction</span>
+                    <h3 class="project-title">Structural Steel Framework</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Jharsuguda, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 4 - White Commercial Building -->
+            <div class="project-card" data-category="commercial building">
+                <img src="images/4.jpeg" alt="Commercial Building Complex" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Commercial</span>
+                    <h3 class="project-title">Multi-Story Commercial Complex</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bargarh, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 5 - Blue Colored Building -->
+            <div class="project-card" data-category="residential">
+                <img src="images/5.jpeg" alt="Blue Residential Building" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Vibrant Blue Residence</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bolangir, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 6 - White Modern Villa -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/6.jpeg" alt="Modern White Villa" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Luxury White Villa</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sambalpur, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 7 - Under Construction Side View -->
+            <div class="project-card" data-category="building residential">
+                <img src="images/7.jpeg" alt="Construction Side Elevation" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Side Elevation Construction</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bargarh, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 8 - White Building Under Construction -->
+            <div class="project-card" data-category="building residential">
+                <img src="images/8.jpeg" alt="Building Construction Progress" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Modern Construction Progress</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Jharsuguda, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 9 - Interior Staircase -->
+            <div class="project-card" data-category="residential">
+                <img src="images/9.jpeg" alt="Interior Staircase Design" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Designer Staircase Interior</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bargarh, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 10 - Orange & White Building -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/10.jpeg" alt="Orange Residential Building" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Contemporary Color Block Design</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sambalpur, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 11 - Brick Building Under Construction -->
+            <div class="project-card" data-category="building residential">
+                <img src="images/11.jpeg" alt="Brick Building Construction" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Brick Structure Development</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bolangir, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 12 - Grey Modern Building -->
+            <div class="project-card" data-category="commercial building">
+                <img src="images/12.jpeg" alt="Modern Grey Building" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Commercial</span>
+                    <h3 class="project-title">Contemporary Grey Facade</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Jharsuguda, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 13 - Multi-Story Residential -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/13.jpeg" alt="Multi Story Building" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Multi-Story Apartment</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bargarh, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 14 - Brown Apartment Building -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/14.jpeg" alt="Brown Apartment Complex" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Brown Brick Apartment Complex</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sambalpur, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 15 - Modern 3D Render Villa -->
+            <div class="project-card" data-category="residential">
+                <img src="images/15.jpeg" alt="Modern Villa Design" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Luxury Villa Design Concept</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bolangir, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 16 - Modern 3D Render House -->
+            <div class="project-card" data-category="residential">
+                <img src="images/16.jpeg" alt="Modern House Design" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Contemporary House Design</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Jharsuguda, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 17 - Orange Building Duplicate View -->
+            <div class="project-card" data-category="residential building">
+                <img src="images/17.jpeg" alt="Residential Building View" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residential</span>
+                    <h3 class="project-title">Modern Residential Structure</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bargarh, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 18 - Steel Reinforcement Closeup -->
+            <div class="project-card" data-category="building">
+                <img src="images/18.jpeg" alt="Steel Reinforcement Detail" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Building Construction</span>
+                    <h3 class="project-title">Reinforcement Steel Work</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sambalpur, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 19 - Steel Framework Structure -->
+            <div class="project-card" data-category="building">
+                <img src="images/19.jpeg" alt="Steel Framework Construction" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Building Construction</span>
+                    <h3 class="project-title">Structural Framework Construction</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bolangir, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PROJECT 20 - Foundation Steel Work -->
+            <div class="project-card" data-category="building">
+                <img src="images/20.jpeg" alt="Foundation Work" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Building Construction</span>
+                    <h3 class="project-title">Foundation Steel Reinforcement</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Jharsuguda, Odisha</p>
+                    <a href="#" class="project-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- EXISTING PROJECTS (Keeping as they were) -->
+
+        </div>
+    </div>
+</section>
+<!-- Featured Projects Section -->
+<section class="section featured-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+            <p>Detailed case studies of our most notable construction projects</p>
+        </div>
+
+        <!-- Featured Project 1 - Educational Building -->
+        <div class="featured-project">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="main-image-container">
+                        <img src="images/22.jpeg" alt="Modern Educational Complex" class="main-image">
+                    </div>
+                    <div class="featured-gallery">
+                        <img src="images/21.jpeg" alt="Building Front View" class="gallery-thumb" onclick="changeImage(this, 0)">
+                        <img src="images/22.jpeg" alt="Side Perspective" class="gallery-thumb" onclick="changeImage(this, 0)">
+                        <img src="images/25.jpeg" alt="Campus View" class="gallery-thumb" onclick="changeImage(this, 0)">
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <span class="featured-badge"><i class="fas fa-star"></i> Featured Project</span>
+                    <h3>Modern Educational Complex</h3>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Location:</strong> Bargarh District</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span><strong>Duration:</strong> 18 Months</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span><strong>Area:</strong> 15,000 sq.ft</span>
+                        </div>
+                        <div class="detail-item">
+                            
+                            <span><strong>Type:</strong> Educational Institution (Complete Turnkey)</span>
+                        </div>
+                    </div>
+                    <p class="featured-description">
+                        Complete construction of a multi-story educational complex featuring modern classrooms, administrative offices, and recreational facilities. The project included comprehensive civil work, structural framework, and complete finishing with high-quality materials.
+                    </p>
+                    <div class="project-highlights">
+                        <h4><i class="fas fa-check-circle"></i> Project Highlights:</h4>
+                        <ul>
+                            <li>Multi-story building with spacious corridors</li>
+                            <li>Modern classroom facilities with natural ventilation</li>
+                            <li>Durable construction with earthquake-resistant design</li>
+                            <li>Large campus area with proper landscaping</li>
+                        </ul>
+                    </div>
+                    <div class="client-feedback">
+                        <p>"RC Rana Construction delivered an exceptional educational facility. The quality of construction and attention to detail is remarkable. The building is strong, functional, and aesthetically pleasing."</p>
+                        <span class="client-name">- Educational Trust Committee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Project 2 - Multi-Story Residential Building -->
+        <div class="featured-project">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="main-image-container">
+                        <img src="images/32.jpeg" alt="Multi-Story Residential Complex" class="main-image">
+                    </div>
+                    <div class="featured-gallery">
+                        <img src="images/30.jpeg" alt="Construction Progress" class="gallery-thumb" onclick="changeImage(this, 1)">
+                        <img src="images/33.jpeg" alt="Building Structure" class="gallery-thumb" onclick="changeImage(this, 1)">
+                        <img src="images/27.jpeg" alt="Under Construction" class="gallery-thumb" onclick="changeImage(this, 1)">
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <span class="featured-badge"><i class="fas fa-star"></i> Featured Project</span>
+                    <h3>Multi-Story Residential Complex</h3>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Location:</strong> Bargarh Town</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span><strong>Duration:</strong> 14 Months</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span><strong>Area:</strong> 8,000 sq.ft</span>
+                        </div>
+                        <div class="detail-item">
+                            
+                            <span><strong>Type:</strong> Residential Apartment Building (With Material)</span>
+                        </div>
+                    </div>
+                    <p class="featured-description">
+                        Construction of a modern 4-story residential apartment building with multiple housing units. The project showcases our expertise in structural engineering, quality construction, and timely delivery. Features robust RCC structure with modern amenities.
+                    </p>
+                    <div class="project-highlights">
+                        <h4><i class="fas fa-check-circle"></i> Project Highlights:</h4>
+                        <ul>
+                            <li>Strong RCC framework with quality materials</li>
+                            <li>Multiple residential units with balconies</li>
+                            <li>Modern architectural design with proper ventilation</li>
+                            <li>Earthquake-resistant construction techniques</li>
+                        </ul>
+                    </div>
+                    <div class="client-feedback">
+                        <p>"Outstanding workmanship and professional approach. RC Rana Construction built a sturdy and beautiful residential complex. The structural quality gives us complete confidence. Highly recommended!"</p>
+                        <span class="client-name">- Apartment Owners Association</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Project 3 - Commercial Institutional Building -->
+        <div class="featured-project">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="main-image-container">
+                        <img src="images/34.jpeg" alt="Commercial Institutional Building" class="main-image">
+                    </div>
+                    <div class="featured-gallery">
+                        <img src="images/31.jpeg" alt="Building Facade" class="gallery-thumb" onclick="changeImage(this, 2)">
+                        <img src="images/28.jpeg" alt="Front Elevation" class="gallery-thumb" onclick="changeImage(this, 2)">
+                        <img src="images/24.jpeg" alt="Construction Phase" class="gallery-thumb" onclick="changeImage(this, 2)">
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <span class="featured-badge"><i class="fas fa-star"></i> Featured Project</span>
+                    <h3>Commercial Institutional Building</h3>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Location:</strong> Main Road, Bargarh</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span><strong>Duration:</strong> 10 Months</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span><strong>Area:</strong> 4,500 sq.ft</span>
+                        </div>
+                        <div class="detail-item">
+                            
+                            <span><strong>Type:</strong> Commercial Building (Complete Contract)</span>
+                        </div>
+                    </div>
+                    <p class="featured-description">
+                        Complete construction of a modern commercial building suitable for offices and institutional use. The project features contemporary architecture with emphasis on functionality, durability, and aesthetic appeal.
+                    </p>
+                    <div class="project-highlights">
+                        <h4><i class="fas fa-check-circle"></i> Project Highlights:</h4>
+                        <ul>
+                            <li>Modern facade with premium finishing</li>
+                            <li>Spacious interior with flexible layouts</li>
+                            <li>Quality construction with branded materials</li>
+                            <li>Strategic location with good accessibility</li>
+                        </ul>
+                    </div>
+                    <div class="client-feedback">
+                        <p>"Professional service from start to finish. The building quality is excellent and the team was responsive to all our requirements. RC Rana Construction is truly the best in Bargarh!"</p>
+                        <span class="client-name">- Commercial Property Owner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+       <script>
+        function changeImage(thumbnail, projectIndex) {
+            // Find the parent featured-project
+            const project = thumbnail.closest('.featured-project');
+            
+            // Get the main image element
+            const mainImage = project.querySelector('.main-image');
+            
+            // Get all thumbnails in this project
+            const thumbnails = project.querySelectorAll('.gallery-thumb');
+            
+            // Remove active class from all thumbnails
+            thumbnails.forEach(thumb => thumb.classList.remove('active'));
+            
+            // Add active class to clicked thumbnail
+            thumbnail.classList.add('active');
+            
+            // Change the main image source and alt text
+            mainImage.src = thumbnail.src;
+            mainImage.alt = thumbnail.alt;
+        }
+    </script>
+
+    <!-- Project Statistics Section -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <span class="stat-number" data-target="500">0</span>
+                        <span class="stat-label">Total Projects</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fas fa-building"></i></div>
+                        <span class="stat-number" data-target="250">0</span>
+                        <span class="stat-label">Building Construction</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fas fa-border-all"></i></div>
+                        <span class="stat-number" data-target="150">0</span>
+                        <span class="stat-label">Boundary Projects</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-label">Client Satisfaction %</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos Section -->
+    <section class="section clients-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted by Leading Clients</h2>
+                <p>We've had the privilege of working with renowned clients across Odisha</p>
+            </div>
+            
+            <div class="client-logos">
+                <div class="client-logo">
+                    <h4 style="color: var(--primary-gold);">Client 1</h4>
+                </div>
+                <div class="client-logo">
+                    <h4 style="color: var(--primary-gold);">Client 2</h4>
+                </div>
+                <div class="client-logo">
+                    <h4 style="color: var(--primary-gold);">Client 3</h4>
+                </div>
+                <div class="client-logo">
+                    <h4 style="color: var(--primary-gold);">Client 4</h4>
+                </div>
+                <div class="client-logo">
+                    <h4 style="color: var(--primary-gold);">Client 5</h4>
+                </div>
+                <div class="client-logo">
+                    <h4 style="color: var(--primary-gold);">Client 6</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Next Project?</h2>
+            <p class="lead mb-4">Let's build something amazing together!</p>
+            <a href="contact.html" class="btn-cta">Get Free Consultation</a>
+            <div class="mt-4">
+                <h4 class="text-white">Or Call Us Directly</h4>
+                <p class="lead">
+                    <a href="tel:8144383359" class="text-white text-decoration-none"><i class="fas fa-phone-alt"></i> 8144383359</a> | 
+                    <a href="tel:9556853930" class="text-white text-decoration-none">9556853930</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>About RC Rana Construction</h5>
+                    <p>Leading construction company in Bargarh, Odisha, offering complete building solutions with 15+ years of experience. We provide construction services with or without raw materials.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Our Services</h5>
+                    <ul>
+                        <li><a href="services.html">Building Construction</a></li>
+                        <li><a href="services.html">Boundary Construction</a></li>
+                        <li><a href="services.html">Borewell Machine</a></li>
+                        <li><a href="services.html">JCB Services</a></li>
+                        <li><a href="services.html">Piling Machine</a></li>
+                        <li><a href="services.html">Equipment Rental</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt text-warning"></i>
+                            Railway Station Road, Bargarh 768028 (ODISHA)
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone text-warning"></i>
+                            <a href="tel:8144383359">8144383359</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone text-warning"></i>
+                            <a href="tel:9556853930">9556853930</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope text-warning"></i>
+                            <a href="mailto:manojconstructionpvtltd@gmail.com">manojconstructionpvtltd@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">&copy; 2026 RC Rana Construction & Developer. All Rights Reserved.</p>
+                <p class="developed-by">Developed by: <a href="https://maharishidigitalhub.com" target="_blank">Maharishi Digital Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918144383359" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Filter Projects
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                // Get filter value
+                const filterValue = this.getAttribute('data-filter');
+                
+                // Filter projects
+                projectCards.forEach(card => {
+                    if (filterValue === 'all') {
+                        card.classList.remove('hidden');
+                        card.style.animation = 'fadeInUp 0.6s ease forwards';
+                    } else {
+                        const category = card.getAttribute('data-category');
+                        if (category.includes(filterValue)) {
+                            card.classList.remove('hidden');
+                            card.style.animation = 'fadeInUp 0.6s ease forwards';
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    }
+                });
+            });
+        });
+
+        // Counter Animation
+        const counterObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-target'));
+                        let count = 0;
+                        const increment = target / 100;
+                        const timer = setInterval(() => {
+                            count += increment;
+                            if (count >= target) {
+                                counter.textContent = target + (target === 100 ? '%' : '+');
+                                clearInterval(timer);
+                            } else {
+                                counter.textContent = Math.floor(count) + (target === 100 ? '%' : '+');
+                            }
+                        }, 20);
+                    });
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            counterObserver.observe(statsSection);
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile Menu Close
+        const navLinks = document.querySelectorAll('.nav-link');
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth < 992) {
+                    const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+                        toggle: false
+                    });
+                    bsCollapse.hide();
+                }
+            });
+        });
+
+        // Project Card Click Animation
+        projectCards.forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (!e.target.closest('.project-btn')) {
+                    const overlay = this.querySelector('.project-overlay');
+                    if (overlay.style.bottom === '0px') {
+                        overlay.style.bottom = '-100%';
+                    } else {
+                        overlay.style.bottom = '0px';
+                    }
+                }
+            });
+        });
+
+        // Add stagger animation delay on page load
+        window.addEventListener('load', function() {
+            projectCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+
+        // Lazy Loading for Images
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver(function(entries, observer) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.style.opacity = '1';
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            document.querySelectorAll('.project-image, .featured-image img').forEach(img => {
+                imageObserver.observe(img);
+            });
+        }
+    </script>
+</body>
+</html>
